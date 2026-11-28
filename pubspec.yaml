@@ -1,0 +1,7 @@
+
+name: quiz_planetas
+description: Quiz sobre os planetas do Sistema Solar.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
